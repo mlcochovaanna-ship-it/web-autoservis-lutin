@@ -1,0 +1,23 @@
+# Do repozitáře patří jen soubory, které se nahrávají na hosting.
+# Vše ostatní (náhledy, zdrojová loga, PDF, systémové soubory) se ignoruje.
+/*
+!/.gitignore
+!/.htaccess
+!/index.html
+!/404.html
+!/style.css
+!/robots.txt
+!/sitemap.xml
+!/llms.txt
+!/favicon.ico
+!/favicon.svg
+!/fonts/
+!/Obrazky/
+/Obrazky/*
+!/Obrazky/logo-web.png
+!/Obrazky/tagline-zluta.png
+!/Obrazky/og-image.png
+!/Obrazky/favicon-192.png
+!/Obrazky/apple-touch-icon.png
+!/Obrazky/pozadi.webp
+.DS_Store

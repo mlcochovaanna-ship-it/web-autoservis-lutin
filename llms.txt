@@ -1,0 +1,14 @@
+# Autoservis LUTÍN
+
+> Auto – Moto – Pneu servis v Lutíně. Jednostránkový informační web s kontaktem a adresou.
+
+## Kontakt
+
+- Provozovatel: Milan Mlčoch (fyzická osoba zapsaná v živnostenském rejstříku), IČO 87183072
+- Adresa: Třebčínská 335, 783 49 Lutín
+- Telefon: +420 739 404 025
+- Provozní doba: dle předchozí telefonické domluvy; volat v pracovní dny od 8:00 do 16:00; sobota a neděle zavřeno
+
+## Stránky
+
+- [Úvodní stránka](https://autoservis-lutin.cz/): kontakt, adresa a provozní doba
