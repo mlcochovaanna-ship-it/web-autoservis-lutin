@@ -12,6 +12,10 @@ Options -Indexes
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
+  # Zákaz přístupu k souborům a složkám začínajícím tečkou (.git, .gitignore ...),
+  # kdyby se při nasazení z GitHubu dostaly do kořene webu. Výjimka: .well-known
+  RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L]
+
   # www -> bez www (hlavní adresa je https://autoservis-lutin.cz)
   RewriteCond %{HTTP_HOST} ^www\.autoservis-lutin\.cz$ [NC]
   RewriteRule ^ https://autoservis-lutin.cz%{REQUEST_URI} [R=301,L]
@@ -55,7 +59,7 @@ ErrorDocument 404 /404.html
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 
   # Obsah smí pocházet jen z tohoto webu (žádné cizí skripty, písma ani obrázky)
-  Header always set Content-Security-Policy "default-src 'none'; img-src 'self' data:; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'; object-src 'none'"
+  Header always set Content-Security-Policy "default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'self'; object-src 'none'"
 </IfModule>
 
 # --------------------------------------------------------------------------

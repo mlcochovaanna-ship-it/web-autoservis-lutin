@@ -41,7 +41,7 @@
   --background: #0b0b0c;       /* záloha pozadí, než se načte obrázek */
   --text: #f4f4f5;
   --muted: #a1a1aa;            /* štítky a méně důležitý text */
-  --subtle: #8a8a93;           /* nejméně důležitý text (patička) */
+  --subtle: #9a9aa3;           /* nejméně důležitý text (patička), kontrast min. 5:1 */
   --line: #2a2a2e;             /* dělicí čáry */
   --glass: rgba(40, 40, 46, .30);          /* skleněná karta */
   --glass-border: rgba(255, 255, 255, .12);
@@ -140,8 +140,22 @@ img { display: block; height: auto; }
   border-top: 1px solid var(--line);
 }
 
-/* Štítek nad údajem */
+/* Text pouze pro čtečky obrazovky (není vidět) */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Štítek nad údajem (je to podnadpis h2, vzhled zůstává jako štítek) */
 .label {
+  font-weight: 400;
   font-size: var(--text-small);
   text-transform: uppercase;
   letter-spacing: var(--tracking-label);
@@ -154,7 +168,8 @@ img { display: block; height: auto; }
 /* Odkaz na mapu */
 .map {
   display: inline-block;
-  margin-top: var(--space-2);
+  margin-top: var(--space-1);
+  padding: .125rem 0;           /* odkaz je vysoký aspoň 24 px (snadnější trefení) */
   color: var(--muted);
 }
 .map:hover, .map:focus-visible { color: var(--text); }
